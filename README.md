@@ -33,6 +33,10 @@ It gives a theorem, with a written proof, for one explicit setting: a curved bac
 
 A short follow-up note. It asks what happens away from paper 1's single point, when the charge is varied on its own (off the "Pauli slice"). At four such points, it shows that two of the theorem's hypotheses hold exactly, and keep holding nearby: on small open ranges of the charge, and on a small open region of two parameters with the others fixed. **Whether the theorem itself extends there is stated as an open question, not proved.** Every claim in the note carries a label saying how it was established (exact, numerical or assumed).
 
+### In progress: Paper 3, Phase 1 ([folder](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates/tree/main/P3_phase1))
+
+Two pre-registered computations extend paper 2: an exact classification along the whole real crossing curve at one setting (within the region studied), and a sweep at 37 sampled parameter settings. Every classified simple crossing has the Jordan structure J₂ ⊕ 3J₁. The multiple-root crossings are also classified, including the J₃ ⊕ 3J₁ off-slice triple crossings. Both use exact arithmetic and were reproduced on my own PC; they have been reviewed by AI systems only. **Nothing is claimed between the sampled settings, and there is no paper yet.**
+
 ### How it was checked
 
 - **Paper 1** grew out of back-and-forth work between me, Claude and ChatGPT, with overlapping roles; for specific steps one system audited the other. Key lemmas were tested by statement-only blind derivations, with hash-frozen records.
