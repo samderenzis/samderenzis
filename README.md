@@ -1,8 +1,8 @@
 # Hi, I'm Sam 👋
 
-**I build software and explore research questions through an iterative collaboration with AI.** My background is in operations and business systems, where checking records, investigating discrepancies and working through exceptions are part of the job. I bring that experience to how I question outputs and test results.
+**I direct research and software projects built with AI, and I check everything before it goes public.** My background is in operations and business systems, where checking records, investigating discrepancies and working through exceptions are part of the job. I bring that habit to AI work: a result isn't done until it has been checked by someone other than the one who produced it.
 
-I start with ideas and goals, then work back and forth with AI systems as they propose approaches, write code and, in my research, draft mathematics. I have them challenge each other's reasoning. I also question them along the way and ask for explanations I can follow. I help steer the work through discussion and testing, and I'm learning Python so I can take on more implementation myself.
+I'm not a mathematician. I set the questions and goals, decide what is in scope, and approve each stage. One AI system (Claude) builds: code, proofs, papers and release packages. Others (ChatGPT, Perplexity) review that work adversarially and can stop a release. I re-run every check on my own PC, ask for explanations I can follow, and publish only what has passed. I'm learning Python so I can take on more of the implementation myself.
 
 ![AI-Collaborative](https://img.shields.io/badge/Method-AI--Collaborative_Development-blueviolet?style=for-the-badge)
 ![Learning Python](https://img.shields.io/badge/Currently_Learning-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -10,63 +10,78 @@ I start with ideas and goals, then work back and forth with AI systems as they p
 
 ---
 
-## 🔬 Featured project: [rarita-schwinger-well-posedness](https://github.com/samderenzis/rarita-schwinger-well-posedness)
+## 🔬 Research: charged spin-3/2 fields
 
-[![Paper](https://img.shields.io/badge/paper-PDF-informational?style=flat-square)](https://github.com/samderenzis/rarita-schwinger-well-posedness/blob/main/paper/main.pdf)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24413647-blue?style=flat-square)](https://doi.org/10.5281/zenodo.24413647)
-![Validator](https://img.shields.io/badge/validator_%2836_checks%29-COMPLETE__PASS-brightgreen?style=flat-square)
+![Papers](https://img.shields.io/badge/papers-2_on_rxiVerse-informational?style=flat-square)
 ![Status](https://img.shields.io/badge/status-not_peer_reviewed-orange?style=flat-square)
+![Review](https://img.shields.io/badge/review-AI_systems_only-lightgrey?style=flat-square)
 
 **The question.** Are the equations for a **charged, massive spin-3/2 (Rarita–Schwinger) field** well-behaved? Physicists have worked on this since the Velo–Zwanziger problem of the 1960s.
 
-**What the paper states.** It gives a theorem, with a written proof, for one explicit setting: a curved background with a steady magnetic field, at one exact parameter point. In that setting, the equations **cannot have existence, uniqueness and a loss-free energy bound all at once**. The obstruction is an exact, checkable algebraic structure: a Jordan block.
+### Paper 1: the obstruction ([rarita-schwinger-well-posedness](https://github.com/samderenzis/rarita-schwinger-well-posedness))
 
-**How it was checked.**
-- The work developed iteratively between me, Claude and ChatGPT. Their roles overlapped; for specific steps, one system audited the other's work.
-- Key lemmas were tested by statement-only blind derivations, with hash-frozen records.
-- The algebra was checked exactly, in three engines.
-- Mutation tests confirm that the checks catch faults introduced on purpose.
-- An AI review of the paper, code and archive reported no errors in the mathematics.
-- `COMPLETE_PASS` is the validation suite's own reported status for its 36 checks. It is not a certification of the theorem.
+[![rxiVerse](https://img.shields.io/badge/rxiVerse-2611.0051-informational?style=flat-square)](https://rxiverse.org/abs/2611.0051)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24413647-blue?style=flat-square)](https://doi.org/10.5281/zenodo.24413647)
+![Validator](https://img.shields.io/badge/validator_%2836_checks%29-COMPLETE__PASS-brightgreen?style=flat-square)
 
-**Check it yourself.**
-- The exact witness can be checked with Python, with no third-party packages required.
-- The full validator needs a few packages. It took about 3 minutes on my 12-core desktop.
-- See the [paper](https://github.com/samderenzis/rarita-schwinger-well-posedness/blob/main/paper/main.pdf), the [repository](https://github.com/samderenzis/rarita-schwinger-well-posedness), the [archived releases on Zenodo](https://doi.org/10.5281/zenodo.24413647), and the [guide to running the validator](https://github.com/samderenzis/rarita-schwinger-well-posedness/blob/main/RUNNING_THE_VALIDATOR.md).
+It gives a theorem, with a written proof, for one explicit setting: a curved background with a steady magnetic field, at one exact parameter point. In that setting, the equations **cannot have existence, uniqueness and a loss-free energy bound all at once**. The obstruction is an exact, checkable algebraic structure: a Jordan block.
 
-**Status.**
+### Paper 2: does it persist? ([paper folder](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates/tree/main/paper_persistence_note_v1_0))
+
+[![rxiVerse](https://img.shields.io/badge/rxiVerse-2612.0001-informational?style=flat-square)](https://rxiverse.org/abs/2612.0001)
+[![DOI](https://img.shields.io/badge/certificates_DOI-10.5281%2Fzenodo.24645483-blue?style=flat-square)](https://doi.org/10.5281/zenodo.24645483)
+
+A short follow-up note. It asks what happens away from paper 1's single point, when the charge is varied on its own (off the "Pauli slice"). At four such points, it shows that two of the theorem's hypotheses hold exactly, and keep holding nearby: on small open ranges of the charge, and on a small open region of two parameters with the others fixed. **Whether the theorem itself extends there is stated as an open question, not proved.** Every claim in the note carries a label saying how it was established (exact, numerical or assumed).
+
+### How it was checked
+
+- **Paper 1** grew out of back-and-forth work between me, Claude and ChatGPT, with overlapping roles; for specific steps one system audited the other. Key lemmas were tested by statement-only blind derivations, with hash-frozen records.
+- **Since then the roles are fixed:** Claude builds, ChatGPT and Perplexity review, and I decide. A reviewer's NO-GO stops a release until the problem is fixed and reviewed again (paper 2 itself went through this).
+- Planned checks are written down before they are run (pre-registration), so results can't be chosen after the fact.
+- The algebra is checked in exact arithmetic; the certificates are re-checked by an independent verifier.
+- Planted-bug and mutation tests confirm that the checks catch faults introduced on purpose.
+- I reproduce the main runs on my own machine. Releases are pinned by SHA-256 checksums, and the main ones are archived on Zenodo. Published versions are frozen; corrections go into new versions.
+- `COMPLETE_PASS` is the validation suite's own reported status for its 36 checks. It is not a certification of the theorem. Passing tests show the code does what it says; they do not prove the mathematics. AI systems agreeing with each other is not the same as expert review.
+
+### Check it yourself
+
+- Paper 1's exact witness can be checked with Python, with no third-party packages required. The full validator needs a few packages; it took about 3 minutes on my 12-core desktop ([guide](https://github.com/samderenzis/rarita-schwinger-well-posedness/blob/main/RUNNING_THE_VALIDATOR.md)).
+- The certificates have their own tests and verifier: [rarita-schwinger-off-slice-certificates](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates) (releases B0 and B1 archived on [Zenodo](https://doi.org/10.5281/zenodo.24645483)).
+- Earlier exploratory work along the same direction: [rarita-schwinger-off-slice](https://github.com/samderenzis/rarita-schwinger-off-slice).
+
+### Status
+
 - Reviewed by AI systems only.
 - **Not reviewed by a human expert, not independently replicated, and not formally machine-verified.**
-- Narrow scope: one setting, one parameter point.
-- It does not say which of the three properties fails, and no broader physical conclusion should be drawn from it.
+- Narrow scope: specific settings and parameter points.
+- Paper 1 does not say which of the three properties fails, and no broader physical conclusion should be drawn from either paper.
 - Feedback from specialists in hyperbolic PDE or higher-spin fields is very welcome.
-
-🧭 **Follow-up:** two separate, exploratory repos ask whether the breakdown survives when the charge is varied on its own, off the "Pauli slice". [rarita-schwinger-off-slice](https://github.com/samderenzis/rarita-schwinger-off-slice) has AI-checked results along that direction (exact Jordan chains at the split crossings). [rarita-schwinger-off-slice-certificates](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates) (release B6.6.1) adds exact-arithmetic certificates, an independent verifier, and planted-bug and mutation tests that check the verifier itself. Its Stage B0 (Nov 2026) certifies two of the theorem's hypotheses exactly at four off-slice points (not yet a general result). It was built with Claude and reviewed by ChatGPT and Perplexity; it has not been reviewed by a human expert.
 
 ## 🔨 What I build (with AI)
 
 | Area | What that looks like |
 |---|---|
 | 🔬 **Research verification** | Validation suites, exact-arithmetic checks, hash-pinned archives, mutation tests that confirm the checks catch introduced faults ([rarita-schwinger-well-posedness](https://github.com/samderenzis/rarita-schwinger-well-posedness), [rarita-schwinger-off-slice-certificates](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates)) |
-| 📄 **Document processing** | PDF parsing, form generation, data extraction pipelines (Python) |
-| 🗂️ **Structured data** | JSON modeling, schema inference, CSV/flat-file processing |
-| 📊 **Excel/VBA applications** | Config-driven rule tables, batch processing, a self-testing framework that checks its own behavior |
+| 🗂️ **Archive tooling** | A checksum-verified sorter for my research archive: every file hashed, downloads checked against a manifest before unpacking, nothing deleted without confirmation |
+| 📄 **Data extraction** | Pulling tables out of PDFs into clean, checked datasets (Python) |
 
-These projects use AI-written code, developed through the collaborative process described above. *More repos coming as I clean them up for sharing.*
+The code in these projects is written by AI, under my direction and checked the same way.
 
 ## 🧭 How I work
 
-- 🔎 For tasks I know firsthand, I use that experience to judge whether an automated result makes sense. In unfamiliar technical work, I ask for explanations and rely on tests and cross-checks, not a convincing answer.
-- 📋 Write down the goal, clarify the rules, and refine the requirements as the work develops
+- 🔎 For tasks I know firsthand, I use that experience to judge whether an automated result makes sense. In unfamiliar technical work, I ask for explanations and rely on tests and independent cross-checks, not a convincing answer.
+- 🧑‍⚖️ Separate roles: the system that builds something doesn't get to approve it
+- 📋 Write the plan and the pass/fail checks down first; approving a plan is not the same as approving the work
 - ✅ Tests over hope, including deliberately broken inputs that the tests must catch
-- 🔁 Multiple AI systems used to challenge proposed solutions, surface disagreements and guide revisions
+- 🏷️ Honest labels: every claim says how it was established, and "checked by AI" is never presented as "checked by an expert"
+- 🔒 Everything checksummed; published work is frozen and fixed only by new versions
 - 📓 Negative results and failed attempts stay on the record
 
-## 📚 Currently learning
+## 📚 Learning
 
 ![Python](https://img.shields.io/badge/Python-fundamentals-3776AB?style=flat-square&logo=python&logoColor=white)
-![Google IT Support](https://img.shields.io/badge/Google_IT_Support-Certificate_in_progress-4285F4?style=flat-square&logo=google&logoColor=white)
 ![College Coursework](https://img.shields.io/badge/College-transferable_coursework-green?style=flat-square)
+![Google Tech Support](https://img.shields.io/badge/Google-Technical_Support_Fundamentals_(completed)-4285F4?style=flat-square&logo=google&logoColor=white)
 
 ## 🖥️ Hardware & systems toolbox
 
