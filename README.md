@@ -35,7 +35,7 @@ A short follow-up note. It asks what happens away from paper 1's single point, w
 
 ### In progress: Paper 3, Phase 1 ([folder](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates/tree/main/P3_phase1))
 
-Two pre-registered computations extend paper 2: an exact classification along the whole real crossing curve at one setting (within the region studied), and a sweep at 37 sampled parameter settings. Every classified simple crossing has the Jordan structure J₂ ⊕ 3J₁. The multiple-root crossings are also classified, including the J₃ ⊕ 3J₁ off-slice triple crossings. Both use exact arithmetic and were reproduced on my own PC; they have been reviewed by AI systems only. **Nothing is claimed between the sampled settings, and there is no paper yet.**
+Two pre-registered computations extend paper 2: an exact classification along the whole real crossing curve at one setting (within the region studied), and a sweep at 37 sampled parameter settings. Every classified simple crossing has the Jordan structure J₂ ⊕ 3J₁. The multiple-root crossings are also classified, including the J₃ ⊕ 3J₁ off-slice triple crossings. Both use exact arithmetic and were reproduced on my own PC; they have been reviewed by AI systems only. **Nothing is claimed between the sampled settings, and there is no paper yet.** A third step (S3) varied one fixed coefficient of the coupling: among the 9 values tested, the method's required constant-matrix divergence identity existed only at the value used in the paper. As a result, the Jordan-structure question could not be evaluated at the other 8 values ([release P3-S3](https://doi.org/10.5281/zenodo.24766372)).
 
 ### How it was checked
 
