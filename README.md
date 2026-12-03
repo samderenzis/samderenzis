@@ -1,8 +1,18 @@
 # Hi, I'm Sam 👋
 
-**I direct research and software projects built with AI, and I check everything before it goes public.** My background is in operations and business systems, where checking records, investigating discrepancies and working through exceptions are part of the job. I bring that habit to AI work: a result isn't done until it has been checked by someone other than the one who produced it.
+By day I work in operations in wholesale distribution: auditing invoices, chasing down billing discrepancies and making sure things are right before customers are billed. Outside work, I've become hooked on theoretical physics.
 
-I'm not a mathematician. I set the questions and goals, decide what is in scope, and approve each stage. One AI system (Claude) builds: code, proofs, papers and release packages. Others (ChatGPT, Perplexity) review that work adversarially and can stop a release. I re-run every check on my own PC, ask for explanations I can follow, and publish only what has passed. I'm learning Python so I can take on more of the implementation myself.
+I'll be honest about the math: it isn't my strength. What draws me in is the ideas, the questions and what the equations are actually saying about the world. When a concept is explained in plain language, I can usually follow the reasoning, ask the next question and see where I want to go with it. AI gives me a way to explore subjects I couldn't pursue on my own.
+
+So I direct research projects built with AI. AI systems do substantial technical work: the calculations, the formal mathematics and all of the code. My part is the curiosity and the questions, steering the exploration, asking for explanations I can follow, questioning results, insisting on checks, and deciding when something is ready to go further or be published. My day job is about catching errors before they go out, and I hold my research to the same standard: a result isn't done until it has been checked by a system other than the one that produced it.
+
+How a project usually develops:
+
+- **Explore.** I start with an idea or a question and ask Claude to analyze it, then take what comes back to ChatGPT to study it further. I go back and forth between the two, asking questions and working to understand the concepts, until the idea takes shape.
+- **Stress-test.** When I feel it has developed enough, I take it to Perplexity for another perspective and a deeper look.
+- **Build and check.** If it survives that, it becomes a structured project with fixed roles: Claude builds the code, proofs, papers and release packages; ChatGPT and Perplexity review the work adversarially and can stop a release; and I direct the project, weigh the feedback and decide whether each stage can go ahead. I re-run the main checks on my own PC, and I publish inconclusive results and limitations alongside everything else.
+
+I'm a learner, not an academic or a professional developer, and I'm learning Python so I can follow more of the implementation myself.
 
 ![AI-Collaborative](https://img.shields.io/badge/Method-AI--Collaborative_Development-blueviolet?style=for-the-badge)
 ![Learning Python](https://img.shields.io/badge/Currently_Learning-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -33,14 +43,19 @@ It gives a theorem, with a written proof, for one explicit setting: a curved bac
 
 A short follow-up note. It asks what happens away from paper 1's single point, when the charge is varied on its own (off the "Pauli slice"). At four such points, it shows that two of the theorem's hypotheses hold exactly, and keep holding nearby: on small open ranges of the charge, and on a small open region of two parameters with the others fixed. **Whether the theorem itself extends there is stated as an open question, not proved.** Every claim in the note carries a label saying how it was established (exact, numerical or assumed).
 
-### In progress: Paper 3, Phase 1 ([folder](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates/tree/main/P3_phase1))
+### In progress: Paper 3 ([folder](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates/tree/main/P3_phase1))
 
-Two pre-registered computations extend paper 2: an exact classification along the whole real crossing curve at one setting (within the region studied), and a sweep at 37 sampled parameter settings. Every classified simple crossing has the Jordan structure J₂ ⊕ 3J₁. The multiple-root crossings are also classified, including the J₃ ⊕ 3J₁ off-slice triple crossings. Both use exact arithmetic and were reproduced on my own PC; they have been reviewed by AI systems only. **Nothing is claimed between the sampled settings, and there is no paper yet.** A third step (S3) varied one fixed coefficient of the coupling: among the 9 values tested, the method's required constant-matrix divergence identity existed only at the value used in the paper. As a result, the Jordan-structure question could not be evaluated at the other 8 values ([release P3-S3](https://doi.org/10.5281/zenodo.24766372)). A fourth step (S2) repeated the classification for the +r branch at 9 pre-registered points in the background parameter b₂ and the mass: at 8 of them every simple crossing on the whole real crossing curve within the region studied (d₀ ≠ 0, |τ| < 1) again has the structure J₂ ⊕ 3J₁, and one setting could not be settled by the method ([release P3-S2](https://doi.org/10.5281/zenodo.24771166)). A short note explains why this structure appears: at a simple crossing, it is equivalent to one coupling term being non-zero.
+Pre-registered computations that extend paper 2. All use exact arithmetic, were reproduced on my own PC, and have been reviewed by AI systems only. **There is no paper yet.**
+
+- **C26 and S1:** an exact classification along the whole real crossing curve at one setting (within the region studied), and a sweep at 37 sampled parameter settings. Every classified simple crossing has the Jordan structure J₂ ⊕ 3J₁; the multiple-root crossings are also classified, including the J₃ ⊕ 3J₁ off-slice triple crossings. Nothing is claimed between the sampled settings ([release P3-S1](https://doi.org/10.5281/zenodo.24732872)).
+- **S3:** varied one fixed coefficient of the coupling. Among the 9 values tested, the method's required constant-matrix divergence identity existed only at the value used in the paper, so the Jordan-structure question could not be evaluated at the other 8 ([release P3-S3](https://doi.org/10.5281/zenodo.24766372)).
+- **S2:** repeated the classification for the +r branch at 9 pre-registered points in the background parameter b₂ and the mass. At 8 of them, every simple crossing on the whole real crossing curve within the region studied (d₀ ≠ 0, |τ| < 1) has the structure J₂ ⊕ 3J₁; at b₂ = 1, the whole-curve L5 question remains inconclusive because the 32 pointwise roots do not settle it ([release P3-S2](https://doi.org/10.5281/zenodo.24771166)).
+- **A short note** explains why this structure appears: at a simple crossing, it is equivalent to one coupling term being non-zero.
 
 ### How it was checked
 
-- **Paper 1** grew out of back-and-forth work between me, Claude and ChatGPT, with overlapping roles; for specific steps one system audited the other. Key lemmas were tested by statement-only blind derivations, with hash-frozen records.
-- **Since then the roles are fixed:** Claude builds, ChatGPT and Perplexity review, and I decide. A reviewer's NO-GO stops a release until the problem is fixed and reviewed again (paper 2 itself went through this).
+- **Paper 1** grew out of the explore loop above, with overlapping roles; for specific steps one system audited the other. Key lemmas were tested by statement-only blind derivations, with hash-frozen records.
+- **Since then the roles are fixed:** Claude builds, ChatGPT and Perplexity review, and I decide. A reviewer's NO-GO stops a release until the problem is fixed and reviewed again (paper 2 and the Paper 3 releases went through this). The reviewers have caught real problems, and they have also been wrong: a review is evidence to weigh, not a verdict.
 - Planned checks are written down before they are run (pre-registration), so results can't be chosen after the fact.
 - The algebra is checked in exact arithmetic; the certificates are re-checked by an independent verifier.
 - Planted-bug and mutation tests confirm that the checks catch faults introduced on purpose.
@@ -50,7 +65,7 @@ Two pre-registered computations extend paper 2: an exact classification along th
 ### Check it yourself
 
 - Paper 1's exact witness can be checked with Python, with no third-party packages required. The full validator needs a few packages; it took about 3 minutes on my 12-core desktop ([guide](https://github.com/samderenzis/rarita-schwinger-well-posedness/blob/main/RUNNING_THE_VALIDATOR.md)).
-- The certificates have their own tests and verifier: [rarita-schwinger-off-slice-certificates](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates) (releases B0 and B1 archived on [Zenodo](https://doi.org/10.5281/zenodo.24645483)).
+- The certificates have their own tests and verifier: [rarita-schwinger-off-slice-certificates](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates) (every release from B0 on archived on [Zenodo](https://doi.org/10.5281/zenodo.24645483); the first release, B6.6.1, predates the archive).
 - Earlier exploratory work along the same direction: [rarita-schwinger-off-slice](https://github.com/samderenzis/rarita-schwinger-off-slice).
 
 ### Status
