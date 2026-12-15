@@ -43,14 +43,16 @@ It gives a theorem, with a written proof, for one explicit setting: a curved bac
 
 A short follow-up note. It asks what happens away from paper 1's single point, when the charge is varied on its own (off the "Pauli slice"). At four such points, it shows that two of the theorem's hypotheses hold exactly, and keep holding nearby: on small open ranges of the charge, and on a small open region of two parameters with the others fixed. **Whether the theorem itself extends there is stated as an open question, not proved.** Every claim in the note carries a label saying how it was established (exact, numerical or assumed).
 
-### In progress: Paper 3 ([folder](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates/tree/main/P3_phase1))
+### Paper 3: certified Jordan classification at 46 points ([folder](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates/tree/main/P3_paper))
 
-Pre-registered computations that extend paper 2. All use exact arithmetic, were reproduced on my own PC, and have been reviewed by AI systems only. **There is no paper yet.**
+[![DOI](https://img.shields.io/badge/release_P3_DOI-10.5281%2Fzenodo.25140919-blue?style=flat-square)](https://doi.org/10.5281/zenodo.25140919)
 
-- **C26 and S1:** an exact classification along the whole real crossing curve at one setting (within the region studied), and a sweep at 37 sampled parameter settings. Every classified simple crossing has the Jordan structure J₂ ⊕ 3J₁; the multiple-root crossings are also classified, including the J₃ ⊕ 3J₁ off-slice triple crossings. Nothing is claimed between the sampled settings ([release P3-S1](https://doi.org/10.5281/zenodo.24732872)).
-- **S3:** varied one fixed coefficient of the coupling. Among the 9 values tested, the method's required constant-matrix divergence identity existed only at the value used in the paper, so the Jordan-structure question could not be evaluated at the other 8 ([release P3-S3](https://doi.org/10.5281/zenodo.24766372)).
-- **S2:** repeated the classification for the +r branch at 9 pre-registered points in the background parameter b₂ and the mass. At 8 of them, every simple crossing on the whole real crossing curve within the region studied (d₀ ≠ 0, |τ| < 1) has the structure J₂ ⊕ 3J₁; at b₂ = 1, the whole-curve L5 question remains inconclusive because the 32 pointwise roots do not settle it ([release P3-S2](https://doi.org/10.5281/zenodo.24771166)).
-- **A short note** explains why this structure appears: at a simple crossing, it is equivalent to one coupling term being non-zero.
+*Certified Jordan classification at sampled light-cone crossings in a fixed-background, Pauli-coupled charged Rarita–Schwinger model.* Pre-registered, exact arithmetic, the computational stages re-run on my own PC, reviewed by AI systems only.
+
+- **Main result:** at each of 46 fixed parameter points, on both branches (+r and −r), within the admissible domain d₀ ≠ 0, −1 < τ < 1, every admissible simple light-cone crossing has the Jordan structure J₂ ⊕ 3J₁; none is semisimple. This includes b₂ = 1, which the earlier stage S2 left inconclusive.
+- **The formulation result C7** (+r at 45 points and −r at 41 only): there, at every admissible covector where the crossing eigenvalue is non-semisimple, no reduction of the eliminated system of the form P₀ + B(k)L(k) is strongly hyperbolic at the frozen base point. It covers only that class of reductions.
+- **Not claimed:** anything between the 46 points, at the chart edge τ = ±1, or at higher-multiplicity crossings (reported as observations only).
+- **Earlier stages** (2026-12-01 to 12-03), released separately: C26 and the S1 sweep ([P3-S1](https://doi.org/10.5281/zenodo.24732872)), S3 ([P3-S3](https://doi.org/10.5281/zenodo.24766372)), S2 and a note on why the structure appears ([P3-S2](https://doi.org/10.5281/zenodo.24771166)).
 
 ### How it was checked
 
