@@ -22,7 +22,7 @@ I'm a learner, not an academic or a professional developer, and I'm learning Pyt
 
 ## 🔬 Research: charged spin-3/2 fields
 
-![Papers](https://img.shields.io/badge/papers-2_on_rxiVerse-informational?style=flat-square)
+![Papers](https://img.shields.io/badge/papers-3_on_rxiVerse-informational?style=flat-square)
 ![Status](https://img.shields.io/badge/status-not_peer_reviewed-orange?style=flat-square)
 ![Review](https://img.shields.io/badge/review-AI_systems_only-lightgrey?style=flat-square)
 
@@ -45,6 +45,7 @@ A short follow-up note. It asks what happens away from paper 1's single point, w
 
 ### Paper 3: certified Jordan classification at 46 points ([folder](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates/tree/main/P3_paper))
 
+[![rxiVerse](https://img.shields.io/badge/rxiVerse-2612.0022-informational?style=flat-square)](https://rxiverse.org/abs/2612.0022)
 [![DOI](https://img.shields.io/badge/release_P3_DOI-10.5281%2Fzenodo.25140919-blue?style=flat-square)](https://doi.org/10.5281/zenodo.25140919)
 
 *Certified Jordan classification at sampled light-cone crossings in a fixed-background, Pauli-coupled charged Rarita–Schwinger model.* Pre-registered, exact arithmetic, the computational stages re-run on my own PC, reviewed by AI systems only.
