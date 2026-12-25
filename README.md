@@ -79,6 +79,16 @@ A short follow-up note. It asks what happens away from paper 1's single point, w
 - Paper 1 does not say which of the three properties fails, and no broader physical conclusion should be drawn from either paper.
 - Feedback from specialists in hyperbolic PDE or higher-spin fields is very welcome.
 
+## 🧠 Exploratory study: physics and the origin of consciousness
+
+[![Repo](https://img.shields.io/badge/repo-physics--of--consciousness-informational?style=flat-square)](https://github.com/samderenzis/physics-of-consciousness)
+![Version](https://img.shields.io/badge/working_draft-v1.0.0-lightgrey?style=flat-square)
+![Status](https://img.shields.io/badge/status-not_peer_reviewed-orange?style=flat-square)
+
+A separate, exploratory project written with AI ([physics-of-consciousness](https://github.com/samderenzis/physics-of-consciousness)): a workbench that takes one idea about consciousness per page (39 sections, from Orch OR and IIT to near-death reports and hauntings), gives it its strongest version, then says what stands against it and what measurement would settle it. Every claim is labelled as textbook physics, unsettled, or worked out there and untested, and each section has five small Python programs that show both sides.
+
+It is a working draft, not research in the sense of the papers above: not peer reviewed, not a result, and some of its ideas have no evidence either way.
+
 ## 🔨 What I build (with AI)
 
 | Area | What that looks like |
@@ -86,6 +96,7 @@ A short follow-up note. It asks what happens away from paper 1's single point, w
 | 🔬 **Research verification** | Validation suites, exact-arithmetic checks, hash-pinned archives, mutation tests that confirm the checks catch introduced faults ([rarita-schwinger-well-posedness](https://github.com/samderenzis/rarita-schwinger-well-posedness), [rarita-schwinger-off-slice-certificates](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates)) |
 | 🗂️ **Archive tooling** | A checksum-verified sorter for my research archive: every file hashed, downloads checked against a manifest before unpacking, nothing deleted without confirmation |
 | 📄 **Data extraction** | Pulling tables out of PDFs into clean, checked datasets (Python) |
+| 🧠 **Exploratory study** | One idea per page, every claim labelled and sourced, with small Python models of each side ([physics-of-consciousness](https://github.com/samderenzis/physics-of-consciousness)) |
 
 The code in these projects is written by AI, under my direction and checked the same way.
 
